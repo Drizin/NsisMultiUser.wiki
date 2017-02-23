@@ -19,3 +19,6 @@ The macro inserts the Install Mode page for the uninstaller. Place this as the f
 ```
 
 
+**Important:**
+
+You cannot use only one of the pages, you have to include both of them in your script.
