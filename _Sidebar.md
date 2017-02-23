@@ -1,6 +1,6 @@
 # Documentation
-### # [[Home]]
+### [[Home]]
 
-[[Pages]]
+### [[Pages]]
 
-[[Callbacks]]
+### [[Callbacks]]
