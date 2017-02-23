@@ -4,7 +4,9 @@ The macro inserts the Install Mode page for the installer. Place this after the 
 
 **Usage:**
 
-`!insertmacro MULTIUSER_PAGE_INSTALLMODE `
+```nsis
+!insertmacro MULTIUSER_PAGE_INSTALLMODE 
+```
 
 ### MULTIUSER_UNPAGE_INSTALLMODE
 
@@ -12,4 +14,8 @@ The macro inserts the Install Mode page for the uninstaller. Place this as the f
 
 **Usage:**
 
-`!insertmacro MULTIUSER_UNPAGE_INSTALLMODE`
+```nsis
+!insertmacro MULTIUSER_UNPAGE_INSTALLMODE
+```
+
+
