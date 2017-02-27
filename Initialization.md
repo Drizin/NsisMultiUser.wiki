@@ -1,4 +1,4 @@
-### MULTIUSER_INIT
+### `MULTIUSER_INIT`
 
 You have to insert this macro in your .onInit function for the plugin to work. It is responsible for the proper initialization of the plugin in the installer.
 
@@ -11,7 +11,7 @@ Function .onInit
 FunctionEnd
 ```
 
-### MULTIUSER_UNINIT
+### `MULTIUSER_UNINIT`
 
 You have to insert this macro in your un.onInit function for the plugin to work. It is responsible for the proper initialization of the plugin in the uninstaller.
 
