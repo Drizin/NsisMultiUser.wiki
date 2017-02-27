@@ -4,15 +4,17 @@
 
 ### [[Installation]]
 
+### [[Defines]]
+
+### [[Variables]]
+
 ### [[Pages]]
 
 ### [[Callbacks]]
 
 ### [[Initialization]]
 
-### [[Defines]]
-
-### [[Variables]]
+### [[Registry Macros]]
 
 ### [[Parameters]]
 
