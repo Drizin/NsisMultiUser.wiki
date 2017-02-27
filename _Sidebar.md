@@ -1,5 +1,8 @@
 # Documentation
+
 ### [[Home]]
+
+### [[Installation]]
 
 ### [[Pages]]
 
