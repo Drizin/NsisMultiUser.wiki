@@ -1,4 +1,4 @@
-### MULTIUSER_RegistryAddInstallInfo
+### `MULTIUSER_RegistryAddInstallInfo`
 This macro writes proper uninstall information to the Windows registry. Insert it in your code right after the `WriteUninstaller`.
 
 **Usage:**
@@ -16,7 +16,7 @@ Section "Core Files (required)" SectionCoreFiles
 SectionEnd
 ```
 
-### MULTIUSER_RegistryRemoveInstallInfo
+### `MULTIUSER_RegistryRemoveInstallInfo`
 This macro removes the uninstall information from the Windows registry. Insert it as the final step in your uninstaller, usually inside a hidden section that executes as the last section.
 
 **Usage:**
