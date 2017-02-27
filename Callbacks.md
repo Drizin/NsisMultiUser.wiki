@@ -1,11 +1,11 @@
-### Standard Callbacks
+# Standard Callbacks
 
-Like all other normal NSIS pages, both the MULTIUSER_PAGE_INSTALLMODE and MULTIUSER_UNPAGE_INSTALLMODE pages support the standart PRE, SHOW, LEAVE callbacks:
+Like all other regular NSIS pages, both the MULTIUSER_PAGE_INSTALLMODE and MULTIUSER_UNPAGE_INSTALLMODE pages support the standart PRE, SHOW, LEAVE callbacks (you can use the same code also when not using any of the `MUI` libraries):
 
 ```nsis
-!define MUI_PAGE_CUSTOMFUNCTION_PRE un.PageInstallModePre
-!define MUI_PAGE_CUSTOMFUNCTION_SHOW un.PageInstallModeShow
-!define MUI_PAGE_CUSTOMFUNCTION_LEAVE un.PageInstallModeLeave
+!define MUI_PAGE_CUSTOMFUNCTION_PRE PageInstallModePre
+!define MUI_PAGE_CUSTOMFUNCTION_SHOW PageInstallModeShow
+!define MUI_PAGE_CUSTOMFUNCTION_LEAVE PageInstallModeLeave
 !insertmacro MULTIUSER_PAGE_INSTALLMODE
 ...
 !define MUI_PAGE_CUSTOMFUNCTION_PRE un.PageInstallModePre
@@ -13,6 +13,8 @@ Like all other normal NSIS pages, both the MULTIUSER_PAGE_INSTALLMODE and MULTIU
 !define MUI_PAGE_CUSTOMFUNCTION_LEAVE un.PageInstallModeLeave
 !insertmacro MULTIUSER_UNPAGE_INSTALLMODE
 ```
+
+# NsisMultiUser Callbacks
 
 ### `MULTIUSER_INSTALLMODE_CHANGE_MODE_FUNCTION`
 
