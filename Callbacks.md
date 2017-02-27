@@ -43,3 +43,11 @@ Function un.PageInstallModeChangeMode
 	!insertmacro MUI_STARTMENU_GETFOLDER "" $StartMenuFolder
 FunctionEnd
 ```
+
+### ~~MULTIUSER_INSTALLMODE_FUNCTION~~
+
+This callback is still supported in old code, but in new code you should use `MULTIUSER_INSTALLMODE_CHANGE_MODE_FUNCTION` instead.
+
+### ~~MULTIUSER_INSTALLMODE_UNFUNCTION~~
+
+This callback is still supported in old code, but in new code you should use `MULTIUSER_INSTALLMODE_CHANGE_MODE_UNFUNCTION` instead.
