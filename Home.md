@@ -6,15 +6,17 @@ Please, navigate to the sections of the documentation:
 
 - [[Installation]]
 
+- [[Defines]]
+
+- [[Variables]]
+
 - [[Pages]]
 
 - [[Callbacks]]
 
 - [[Initialization]]
 
-- [[Defines]]
-
-- [[Variables]]
+- [[Registry Macros]]
 
 - [[Parameters]]
 
