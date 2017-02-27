@@ -4,6 +4,8 @@ NsisMultiUser is an NSIS plugin that allows "per-user" (no admin required) and "
 
 Please, navigate to the sections of the documentation:
 
+- [[Installation]]
+
 - [[Pages]]
 
 - [[Callbacks]]
