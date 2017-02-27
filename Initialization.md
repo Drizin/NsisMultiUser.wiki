@@ -6,8 +6,8 @@ You have to insert this macro in your .onInit function for the plugin to work. I
 
 ```nsis
 Function .onInit
-	...
-	!insertmacro MULTIUSER_INIT	  
+    ...
+    !insertmacro MULTIUSER_INIT	  
 FunctionEnd
 ```
 
