@@ -2,6 +2,8 @@ All return codes are passed from the inner instance to the outer instance and fr
 
 All error codes are in decimal notation for easier debugging.
 
+In order to get the return code of the uninstaller (from the NSIS script, Windows command-line or a program), it has to be executed with the `_?` parameter to prevent it from copying itself to the temporary directory.
+
 # Standard NSIS Return Codes
 
 The standard NSIS return codes are supported. They are:
