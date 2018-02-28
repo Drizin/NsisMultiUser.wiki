@@ -18,7 +18,9 @@ Like all other regular NSIS pages, both the MULTIUSER_PAGE_INSTALLMODE and MULTI
 
 ### `MULTIUSER_INSTALLMODE_CHANGE_MODE_FUNCTION`
 
-Provide a callback function when the current install mode changes (user toggles between per-machine/per-user installation). Usually you'll want to use this to set the `$StartMenuFolder` variable. 
+Provide a callback function when the current install mode changes. It is called when the user toggles between per-machine and per-user installation, but also when the script is initialized, i.e. when the installer/uninstaler starts. It is guaranteed to be called at least once when the installer/uninstaler starts. It is also called when the inner instance starts. 
+
+This callback can be used both for the installer and uninstaller page. Usually you'll want to use this callback to set the `$StartMenuFolder` variable in it. 
 
 **Usage:**
 
@@ -26,25 +28,19 @@ Provide a callback function when the current install mode changes (user toggles 
 !define MULTIUSER_INSTALLMODE_CHANGE_MODE_FUNCTION PageInstallModeChangeMode
 !insertmacro MULTIUSER_PAGE_INSTALLMODE 
 ...
+!define MULTIUSER_INSTALLMODE_CHANGE_MODE_FUNCTION PageInstallModeChangeMode
+!insertmacro MULTIUSER_UNPAGE_INSTALLMODE 
+...
 Function PageInstallModeChangeMode
 	!insertmacro MUI_STARTMENU_GETFOLDER "" $StartMenuFolder
 FunctionEnd
 ```
 
-### `MULTIUSER_INSTALLMODE_CHANGE_MODE_UNFUNCTION`
+### ~~`MULTIUSER_INSTALLMODE_CHANGE_MODE_UNFUNCTION`~~
 
 Same as `MULTIUSER_INSTALLMODE_CHANGE_MODE_FUNCTION`, but for the uninstaller.
 
-**Usage:**
-
-```nsis
-!define MULTIUSER_INSTALLMODE_CHANGE_MODE_UNFUNCTION un.PageInstallModeChangeMode
-!insertmacro MULTIUSER_PAGE_INSTALLMODE 
-...
-Function un.PageInstallModeChangeMode
-    !insertmacro MUI_STARTMENU_GETFOLDER "" $StartMenuFolder
-FunctionEnd
-```
+This callback is still supported in old code, but in new code you should use `MULTIUSER_INSTALLMODE_CHANGE_MODE_FUNCTION` instead.
 
 ### ~~`MULTIUSER_INSTALLMODE_FUNCTION`~~
 
