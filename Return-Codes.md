@@ -38,7 +38,7 @@ Returned from the uninstaller when no version is installed.
 
 ### `MULTIUSER_ERROR_ELEVATION_FAILED (666666)`
 
-Returned by the outer instance when the inner instance cannot start (user aborted elevation dialog, Logon service not running, UAC is not supported by the OS, user without admin priviledges is used in the runas dialog), or was started, but did not have admin rights.
+Returned by the outer instance when the inner instance cannot start (user aborted elevation dialog, Logon service not running, UAC is not supported by the OS, user without admin privileges is used in the runas dialog), or was started, but did not have admin rights.
 
 ### `MULTIUSER_INNER_INSTANCE_BACK (666667)`
 
