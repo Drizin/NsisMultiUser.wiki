@@ -20,7 +20,7 @@ Installation aborted by user (Cancel button).
 
 Installation aborted by script.
 
-# Special NsisMultiUser Return Codes
+# NsisMultiUser Return Codes
 
 The following are additional return codes defined by the script:
 
@@ -43,3 +43,7 @@ Returned by the outer instance when the inner instance cannot start (user aborte
 ### `MULTIUSER_INNER_INSTANCE_BACK (666667)`
 
 Returned by the inner instance when the user presses the Back button on the first visible page (display outer instance).
+
+# Other Return Codes
+
+All other codes are Windows error codes returned by the `GetLastError` function.
